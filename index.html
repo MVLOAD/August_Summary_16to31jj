@@ -42,9 +42,9 @@
     <div class="hero-content">
       <div class="hero-grid">
         <div class="hero-stat"><div class="hs-label">Open Shipments</div><div class="hs-val counter" data-target="553">553</div></div>
-        <div class="hero-stat"><div class="hs-label">EDD Crossed</div><div class="hs-val counter" data-target="159">159</div></div>
-        <div class="hero-stat"><div class="hs-label">Tonnage (kg)</div><div class="hs-val"><span class="counter" data-target="392.36" data-decimals="2">392.67</span>k</div></div>
-        <div class="hero-stat"><div class="hs-label">Approx Revenue</div><div class="hs-val">₹<span class="counter" data-target="49.18" data-decimals="2">49.21</span>L</div></div>
+        <div class="hero-stat"><div class="hs-label">EDD Crossed</div><div class="hs-val counter" data-target="131">131</div></div>
+        <div class="hero-stat"><div class="hs-label">Tonnage (kg)</div><div class="hs-val"><span class="counter" data-target="392.37" data-decimals="2">392.37</span>k</div></div>
+        <div class="hero-stat"><div class="hs-label">Approx Revenue</div><div class="hs-val">₹<span class="counter" data-target="49.18" data-decimals="2">49.18</span>L</div></div>
       </div>
     </div>
   </div>
@@ -98,7 +98,7 @@
       <button class="tab" role="tab" onclick="switchTab('tonnage',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 20V10M12 20V4M6 20v-6"/></svg><span>Tonnage</span></button>
       <button class="tab" role="tab" onclick="switchTab('daily',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><span>Daily Avg</span></button>
       <button class="tab" role="tab" id="tab-btn-edd" onclick="switchTab('edd',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><path d="M12 9v4M12 17h.01"/></svg><span>EDD Crossed</span><span class="tab-count" id="tab-edd-badge">0</span></button>
-     <!-- <button class="tab" role="tab" id="tab-btn-reasons" onclick="switchTab('reasons',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span>Delay Analysis</span><span class="tab-count" id="tab-reasons-badge">0</span></button> -->
+     <!-- <button class="tab" role="tab" id="tab-btn-reasons" onclick="switchTab('reasons',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span>Delay Analysis</span><span class="tab-count" id="tab-reasons-badge">0</span></button>-->
     </div>
 
     <!-- Panel 1: Classification -->
@@ -218,8 +218,8 @@
         <div class="tbl-wrap tbl-scroll"><table class="tbl"><thead><tr><th>Order ID</th><th>Customer</th><th>Type</th><th>Transporter</th><th>EDD</th><th>Delay Reason</th></tr></thead><tbody id="edd-detail-body"></tbody></table></div>
       </div>
     </div>
-<!--
-     Panel 5: Delay Reasons Analysis 
+
+    <!-- Panel 5: Delay Reasons Analysis -->
     <div id="tab-reasons" class="panel">
       <div class="delay-hero anim-up">
         <div class="delay-hero-content">
@@ -305,7 +305,7 @@
     </div>
 
   </div>
--->
+
   <footer class="footer">
     <div class="footer-inner">
       <span class="footer-brand"><svg width="18" height="18" viewBox="0 0 40 40"><rect width="40" height="40" rx="6" fill="#f58220"/><path d="M10 28V12l5 10 5-10v16" stroke="#0f0f0f" stroke-width="2.5" stroke-linecap="round"/></svg>MVIKAS Logistics ·August 2026</span>
